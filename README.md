@@ -1,5 +1,5 @@
 # About Me:
-# Hi there, I'm Nithyasree! <br><br>🎓 3rd Year Computer Science Engineering Student<br>Aspiring Data Scientist & Full Stack Developer<br>Currently learning Java, DSA, React.js, Node.js, AI/ML<br>Passionate about solving real-world problems with technology
+# Hi there, I'm Nithyasree! <br><br>4th Year Computer Science Engineering Student<br>Aspiring Data Scientist & Full Stack Developer<br>Currently learning Java, DSA, React.js, Node.js, AI/ML<br>Passionate about solving real-world problems with technology
 
 
 ## Socials:
